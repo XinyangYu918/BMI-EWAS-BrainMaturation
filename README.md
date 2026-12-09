@@ -22,21 +22,6 @@ Using data from the IMAGEN and STRATIFY cohorts, the study examines:
 - Functional annotation and chromatin-state enrichment of BMI-associated DNA methylation sites.
 - Development and external validation of a BMI-related DNA methylation risk score (bmiMRS).
 
-## Analytical Framework
-
-```mermaid
-flowchart TD
-    A[IMAGEN longitudinal cohort] --> B[BMI trajectories]
-    A --> C[DNA methylation]
-    B --> D[Disordered eating behaviours]
-    B --> E[Structural brain maturation]
-    C --> F[Epigenome-wide association analysis]
-    F --> G[Functional and chromatin-state enrichment]
-    C --> H[LASSO-based methylation risk score]
-    H --> I[External validation in STRATIFY]
-    H --> J[Associations with brain and behavioural phenotypes]
-```
-
 ## Repository Contents
 
 ### 1. BMI and Disordered Eating Behaviours
